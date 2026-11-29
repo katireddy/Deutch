@@ -439,7 +439,7 @@ My city is called Hyderabad. It is in India. There are many restaurants, parks, 
 Use these sentences as a model. Change the details to match your own life.
 
 1. **Mein Name ist Swaroopa.** – My name is Swaroopa.
-2. **Ich bin dreiunddreißig Jahre alt.** – I am 33 years old.
+2. **Ich bin zweiunddreißig Jahre alt.** – I am 33 years old.
 3. **Ich komme aus Indien.** – I come from India.
 4. **Ich wohne in Hyderabad.** – I live in Hyderabad.
 5. **Ich bin IT-Ingenieurin von Beruf.** – I am an IT engineer by profession.
@@ -448,7 +448,7 @@ Use these sentences as a model. Change the details to match your own life.
 8. **Ich spreche Telugu, Kannada, Hindi und Englisch.** – I speak Telugu, Kannada, Hindi and English.
 9. **Ich lerne Deutsch.** – I am learning German.
 
-**Note:** The notebook example says “32 Jahre alt”. Use the age that is correct when you introduce yourself. To say 32: **zweiunddreißig**. To say 33: **dreiunddreißig**.
+**Note:** The notebook example says “32 Jahre alt”. Use the age that is correct when you introduce yourself. To say 32: **zweiunddreißig**. (Use the age that is current when you introduce yourself.)
 
 ### Useful profession sentence patterns
 
