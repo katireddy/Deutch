@@ -43,7 +43,7 @@ When spelling names, email addresses or other words, say each letter clearly.
 |---:|---|---|
 | 0 | null | nool |
 | 1 | eins | ayns |
-| 2 | zwei | tsvाई (tsvai) |
+| 2 | zwei | tsvai |
 | 3 | drei | dry |
 | 4 | vier | feer |
 | 5 | fünf | fuenf |
