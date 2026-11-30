@@ -1,5 +1,7 @@
 # Kapitel 8 – Orte, Richtungen, Zeit, Lebensmittel und Akkusativ
 
+#coomit
+
 > **Level:** A1  
 > **Goal:** Describe places, ask for and give simple directions, talk about dates and time, identify food, and use basic accusative sentences.
 
