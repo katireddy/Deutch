@@ -439,7 +439,7 @@ My city is called Hyderabad. It is in India. There are many restaurants, parks, 
 Use these sentences as a model. Change the details to match your own life.
 
 1. **Mein Name ist Swaroopa.** – My name is Swaroopa.
-2. **Ich bin zweiunddreißig Jahre alt.** – I am 33 years old.
+2. **Ich bin zweiunddreißig Jahre alt.** – I am 32 years old.
 3. **Ich komme aus Indien.** – I come from India.
 4. **Ich wohne in Hyderabad.** – I live in Hyderabad.
 5. **Ich bin IT-Ingenieurin von Beruf.** – I am an IT engineer by profession.
